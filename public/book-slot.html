@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Book Slot</title>
+
+    <link rel="stylesheet"
+    href="css/booking.css">
+
+</head>
+
+<body>
+
+    <div class="bg-glow"></div>
+
+    <div class="booking-container">
+
+        <a href="home.html"
+        class="back-btn">
+
+            ← Back
+
+        </a>
+
+        <h1>
+            Book Appointment
+        </h1>
+
+        <p class="subtitle">
+
+            Schedule your visit quickly
+            and easily.
+
+        </p>
+
+        <form id="bookingForm">
+
+            <input
+            type="text"
+            id="patientName"
+            placeholder="Patient Name"
+            required>
+
+            <select id="doctor">
+
+                <option>
+                    Dr. Sharma
+                </option>
+
+                <option>
+                    Dr. Mehta
+                </option>
+
+                <option>
+                    Dr. Gupta
+                </option>
+
+                <option>
+                    Dr.
+                </option>
+
+            </select>
+
+            <input
+            type="date"
+            id="date"
+            required>
+
+            <input
+            type="time"
+            id="time"
+            required>
+
+            <button type="submit">
+
+                Book Slot
+
+            </button>
+
+        </form>
+
+        <div id="successMessage">
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script src="js/booking.js"></script>
+
+</body>
+
+</html>

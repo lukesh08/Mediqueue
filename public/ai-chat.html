@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>MediQueue AI Assistant</title>
+
+    <link rel="stylesheet"
+    href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="cursor-glow"></div>
+
+    <nav>
+
+        <div class="logo">
+
+            MediQueue AI
+
+        </div>
+
+        <div class="menu-toggle"
+        id="menuToggle">
+
+            ☰
+
+        </div>
+
+        <ul id="navLinks">
+
+            <li>
+
+                <a href="home.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#"
+                id="logoutBtn">
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <section class="chat-section">
+
+        <div class="chat-box">
+
+            <div class="chat-header">
+
+                <div class="bot-status">
+
+                    <span></span>
+
+                    MediBot AI Assistant
+
+                </div>
+
+            </div>
+
+            <div
+            class="chat-messages"
+            id="chatMessages">
+
+                <div class="bot-message">
+
+                    👋 Hello Lukesh!<br><br>
+
+                    I can help with:
+                    <br>
+                    • Fever
+                    <br>
+                    • Headache
+                    <br>
+                    • Cold & Cough
+                    <br>
+                    • General Health Questions
+
+                </div>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input
+                type="text"
+                id="userInput"
+                placeholder="Ask your question...">
+
+                <button
+                id="sendBtn">
+
+                    Send
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>
+
+                MediQueue AI
+
+            </h2>
+
+            <p>
+
+                Smart Healthcare Assistant
+
+            </p>
+
+            <p class="copyright">
+
+                © 2026 MediQueue.
+                All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <script src="js/chatbot.js"></script>
+
+</body>
+
+</html>

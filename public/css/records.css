@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+
+    min-height:100vh;
+
+    padding:40px;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(37,99,235,0.25),
+    transparent 30%),
+
+    linear-gradient(
+    135deg,
+    #071224,
+    #0a1931,
+    #071224
+    );
+
+}
+
+.records-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+}
+
+h1{
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.record-card{
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.07);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    color:white;
+
+    transition:0.3s;
+}
+
+.record-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.record-card h2{
+
+    margin-bottom:10px;
+
+    color:#60a5fa;
+}
+
+.record-card p{
+
+    margin:8px 0;
+
+    color:#cbd5e1;
+}
+
+@media(max-width:600px){
+
+    body{
+        padding:20px;
+    }
+
+    .records-container{
+        padding:20px;
+    }
+
+}

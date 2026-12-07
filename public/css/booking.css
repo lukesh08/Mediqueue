@@ -1,0 +1,217 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+    135deg,
+    #071224,
+    #0a1931,
+    #071224
+    );
+
+    color:white;
+}
+
+.bg-glow{
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:
+    rgba(37,99,235,0.2);
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    animation:
+    floatGlow 6s ease-in-out infinite;
+}
+
+@keyframes floatGlow{
+
+    0%{
+        transform:
+        translateY(0px);
+    }
+
+    50%{
+        transform:
+        translateY(-40px);
+    }
+
+    100%{
+        transform:
+        translateY(0px);
+    }
+
+}
+
+.booking-container{
+
+    width:420px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    box-shadow:
+    0 0 30px rgba(37,99,235,0.15);
+
+    position:relative;
+
+    z-index:2;
+
+    animation:
+    fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:
+        translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:
+        translateY(0);
+    }
+
+}
+
+.back-btn{
+
+    color:#4f8cff;
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    margin-bottom:20px;
+}
+
+h1{
+
+    font-size:36px;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:#cbd5e1;
+
+    margin-bottom:30px;
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+input,
+select{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    background:#0f172a;
+
+    color:white;
+
+    font-size:15px;
+}
+
+button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+button:hover{
+
+    transform:
+    scale(1.05);
+
+    background:#3b82f6;
+
+    box-shadow:
+    0 0 20px
+    rgba(37,99,235,0.5);
+}
+
+#successMessage{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:#4ade80;
+
+    font-weight:bold;
+}
+
+@media(max-width:600px){
+
+    .booking-container{
+
+        width:90%;
+
+        padding:30px 20px;
+    }
+
+    h1{
+
+        font-size:28px;
+    }
+
+}
